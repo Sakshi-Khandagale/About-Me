@@ -23,7 +23,7 @@ That’s when I realized: *I don’t just want to build software… I want to ma
 
 ---
 
-## 🚀 Chapter 3: The Big Leap (CDAC)  
+## 🚀 Chapter 3: The Big Leap (CDAC) - February 2025
 To chase this dream, I joined **CDAC Kharghar** for **PG-DBDA (Post Graduate Diploma in Big Data Analytics)**.  
 
 Here, I discovered the *big world behind data*:  
@@ -86,11 +86,20 @@ Because to me, **data isn’t just numbers — it’s a story waiting to be told
 
 ## 🌍 Let’s Connect  
 <p align="center">
-  <a href="[https://www.linkedin.com/in/sakshi-khandagale-933aa11b6/]"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/></a>
-  <a href="mailto:sakshiik95@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/sakshi-khandagale-933aa11b6/">
+  <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:sakshiik95@gmail.com">
+  <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>  
 
 ---
 
 ✨ *My journey began in 2019… but the story is still being written.*  
-<img src="https://media.giphy.com/media/3o6ZsYm5GbbgnU6fXW/giphy.gif" width="400"/>  
+
+💻 Meanwhile me, still coding my way through life...  
+
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="400"/>
+
