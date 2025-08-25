@@ -37,11 +37,15 @@ It felt like upgrading from being a coder ➝ to being a storyteller of data. �
 
 ---
 
-## 💡 Chapter 4: Who I Am Today  
-Now, I see myself wearing many hats 🎩:  
-- As an **ML Engineer** 🤖 I train models to predict and learn.  
-- As a **Data Engineer** ⚡ I build systems that carry data across pipelines.  
-- As a **Data Analyst** 📊 I turn numbers into stories that businesses understand.  
+## 🎯 Roles I Aspire To
+
+I’m actively building my skills and aiming to step into one of these exciting roles:
+
+🤖 Machine Learning Engineer → training models that can see, predict, and learn
+
+⚡ Data Engineer → building strong data pipelines & big data systems
+
+📊 Data Analyst → turning raw numbers into meaningful insights
 
 Because to me, **data isn’t just numbers — it’s a story waiting to be told.**  
 
